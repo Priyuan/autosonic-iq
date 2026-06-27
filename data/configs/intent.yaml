@@ -1,0 +1,57 @@
+# Intent configuration for automotive voice commands
+# Reference: YAML-based intent definitions
+
+navigation:
+  patterns:
+    - "navigate to {destination}"
+    - "directions to {destination}"
+    - "go to {destination}"
+    - "route to {destination}"
+    - "take me to {destination}"
+  action: navigation
+  responses:
+    default: "📍 Navigating to {destination}. Estimated arrival in 15 minutes."
+    error: "❌ Could not navigate to {destination}."
+
+climate:
+  patterns:
+    - "set temperature to {temperature}"
+    - "turn on ac"
+    - "turn on heater"
+    - "climate control"
+    - "temperature"
+  action: climate
+  responses:
+    success: "🌡️ Setting temperature to {temperature}°F."
+    status: "🌡️ Climate control is currently at {current_temperature}°F."
+
+music:
+  patterns:
+    - "play {song}"
+    - "play song {song}"
+    - "next song"
+    - "previous song"
+    - "increase volume"
+    - "decrease volume"
+  action: music
+  responses:
+    play: "🎵 Playing '{song}'."
+    volume_up: "🔊 Volume increased to {volume}%."
+    volume_down: "🔉 Volume decreased to {volume}%."
+
+diagnostic:
+  patterns:
+    - "check engine"
+    - "vehicle status"
+    - "diagnostics"
+    - "fuel level"
+    - "tire pressure"
+  action: diagnostic
+  responses:
+    status: |
+      🔧 Vehicle Diagnostics:
+      • Engine: {engine_status}
+      • Battery: {battery}%
+      • Fuel Level: {fuel}%
+      • Tire Pressure: {tire_pressure} PSI
+      • Oil Life: {oil}%

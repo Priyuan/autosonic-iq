@@ -1,0 +1,122 @@
+# Environment variables (CRITICAL - DO NOT COMMIT)
+.env
+.env.local
+.env.*.local
+.env.example
+
+# API Keys and secrets
+*.key
+*.pem
+*.crt
+*.p12
+secrets.json
+config.json
+credentials.json
+api_keys.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+automotive_voice_env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+pip-log.txt
+pip-delete-this-directory.txt
+pip-selfcheck.json
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+
+# Audio files
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.aac
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+data/logs/
+
+# Models (large files)
+data/models/*.zip
+data/models/*.pt
+models/*.pt
+*.pth
+
+# Data directories
+data/cache/
+data/temp/
+data/users/
+data/database/
+
+# Environment
+*.pyenv
+.python-version
+
+# Docker
+*.log
+docker-compose.override.yml
+
+# OS
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Coverage reports
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+coverage/
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
